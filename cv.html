@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية - نور جابر محمد الحطاب</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* TODO 1: تنسيق الصفحة والخط */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.7;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        /* TODO 6: ظل الحاوية */
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: #1e293b;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* TODO 2: رأس بخلفية متدرّجة */
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            text-align: center;
+            padding: 40px 25px;
+            border-radius: 14px;
+            margin-bottom: 30px;
+        }
+
+        .cv-header h1 {
+            margin: 15px 0 6px;
+            font-size: 2rem;
+            color: #ffffff;
+        }
+
+        .cv-header p {
+            margin: 6px 0;
+            color: #cbd5e1;
+        }
+
+        /* TODO 7: صورة دائرية */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.25);
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #334155;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            color: #e2e8f0;
+        }
+
+        /* TODO 3: المهارات على شكل وسوم */
+        .skills-list {
+            padding: 0;
+            margin: 0;
+        }
+
+        .skills-list li {
+            list-style: none;
+            display: inline-block;
+            background: #2563eb;
+            color: #ffffff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.95rem;
+        }
+
+        /* TODO 4: جدول منسّق */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #475569;
+            padding: 12px;
+            text-align: right;
+        }
+
+        thead th {
+            background-color: #0f172a;
+            color: #4caf50;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: rgba(255, 255, 255, 0.04);
+        }
+
+        ul.projects-list {
+            padding-right: 20px;
+        }
+
+        ul.projects-list li {
+            margin-bottom: 8px;
+        }
+
+        /* TODO 5: تنسيق الروابط */
+        a {
+            color: #4caf50;
+            text-decoration: none;
+            transition: color 0.2s ease, opacity 0.2s ease;
+        }
+
+        a:hover {
+            color: #81c784;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        <header class="cv-header">
+            <img src="https://picsum.photos/seed/picsum/200/300" alt="الصورة الشخصية" class="profile-img">
+            <h1>نور جابر محمد الحطاب</h1>
+            <p>تكنولوجيا المعلومات والعلوم التطبيقية وأساليب تدريسها | طالبة في جامعة الأقصى</p>
+            <p>
+                البريد الإلكتروني: <a href="mailto:yosof.s.1996@gmail.com">yosof.s.1996@gmail.com</a> |
+                الهاتف: <a href="tel:0598625882">0598625882</a> |
+                <a href="https://github.com" target="_blank">GitHub</a>
+            </p>
+        </header>
+
+        <main>
+            <section>
+                <h2>نبذة عني</h2>
+                <p>طالبة شغوفة بتكنولوجيا المعلومات والعلوم التطبيقية وأساليب تدريسها وتطوير الويب، أحب التعلّم وبناء مواقع حديثة. أدرس حاليًا في جامعة الأقصى، وأركّز على تقنيات الواجهة الأمامية مثل HTML و CSS و JavaScript.</p>
+            </section>
+
+            <section>
+                <h2>المهارات</h2>
+                <ul class="skills-list">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Git &amp; GitHub</li>
+                    <li>التصميم المتجاوب</li>
+                    <li>حل المشكلات</li>
+                    <li>Bootstrap</li>
+                    <li>VS Code</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>المؤهلات الدراسية</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>الدرجة العلمية</th>
+                            <th>المؤسسة</th>
+                            <th>السنة</th>
+                            <th>الحالة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>تكنولوجيا المعلومات والعلوم التطبيقية وأساليب تدريسها</td>
+                            <td>جامعة الأقصى</td>
+                            <td>2023 - حتى الآن</td>
+                            <td>قيد الدراسة</td>
+                        </tr>
+                        <tr>
+                            <td>شهادة الثانوية العامة</td>
+                            <td>المدرسة الثانوية</td>
+                            <td>2019 - 2023</td>
+                            <td>مكتملة</td>
+                        </tr>
+                        <tr>
+                            <td>دورات عبر الإنترنت</td>
+                            <td>freeCodeCamp / Coursera</td>
+                            <td>2024</td>
+                            <td>مكتملة</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section>
+                <h2>المشاريع</h2>
+                <ul class="projects-list">
+                    <li>معرض أعمال شخصي (Portfolio) - موقع شخصي متجاوب مبني باستخدام HTML و CSS</li>
+                    <li>تطبيق آلة حاسبة - آلة حاسبة بسيطة باستخدام JavaScript</li>
+                    <li>تطبيق الطقس - يجلب بيانات الطقس من واجهة برمجية (API)</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>تواصل معي</h2>
+                <p>
+                    <a href="mailto:yosof.s.1996@gmail.com">راسلني عبر البريد</a> |
+                    <a href="https://linkedin.com" target="_blank">LinkedIn</a> |
+                    <a href="https://github.com" target="_blank">GitHub</a>
+                </p>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
